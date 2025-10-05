@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\controllers\\activitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\controllers\\activitiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\controllers\\workoutprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\controllers\\workoutprogramscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\controllers\\exercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\controllers\\exercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\dto\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\dto\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\dto\\activityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\dto\\activityresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\dto\\exercisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\dto\\exercisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\dto\\workoutprogramdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\dto\\workoutprogramdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\models\\workoutprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\models\\workoutprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\models\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\norbit_praktika_final.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\norbit_praktika_final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|c:\\users\\\u0432\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FC38CB72-E8BC-43CF-8BBA-F50F63C05A0C}|norbit_praktika_final\\norbit_praktika_final.csproj|solutionrelative:norbit_praktika_final\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\index.html",
+              "RelativeToolTip": "norbit_praktika_final\\wwwroot\\index.html",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAAAPAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-04T20:34:32.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivityResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ActivityResponseDto.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\DTO\\ActivityResponseDto.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ActivityResponseDto.cs",
+              "RelativeToolTip": "norbit_praktika_final\\DTO\\ActivityResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T11:30:03.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "norbit_praktika_final.csproj",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.csproj",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\norbit_praktika_final.csproj",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.csproj",
+              "RelativeToolTip": "norbit_praktika_final\\norbit_praktika_final.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T19:24:07.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "norbit_praktika_final.http",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.http",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\norbit_praktika_final.http",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\norbit_praktika_final.http",
+              "RelativeToolTip": "norbit_praktika_final\\norbit_praktika_final.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-30T19:23:33.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExerciseDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ExerciseDto.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\DTO\\ExerciseDto.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ExerciseDto.cs",
+              "RelativeToolTip": "norbit_praktika_final\\DTO\\ExerciseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:56:16.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkoutProgramDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\WorkoutProgramDto.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\DTO\\WorkoutProgramDto.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\WorkoutProgramDto.cs",
+              "RelativeToolTip": "norbit_praktika_final\\DTO\\WorkoutProgramDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:55:53.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\UserDto.cs",
+              "RelativeToolTip": "norbit_praktika_final\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:55:11.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Properties\\launchSettings.json",
+              "RelativeToolTip": "norbit_praktika_final\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T16:39:39.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ActivitiesController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\ActivitiesController.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Controllers\\ActivitiesController.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\ActivitiesController.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Controllers\\ActivitiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:36:36.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExercisesController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\ExercisesController.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Controllers\\ExercisesController.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\ExercisesController.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Controllers\\ExercisesController.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwIsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:36:07.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WorkoutProgramsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\WorkoutProgramsController.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Controllers\\WorkoutProgramsController.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\WorkoutProgramsController.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Controllers\\WorkoutProgramsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:35:40.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:35:08.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ActivityDto.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\DTO\\ActivityDto.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\DTO\\ActivityDto.cs",
+              "RelativeToolTip": "norbit_praktika_final\\DTO\\ActivityDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:05:02.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\Activity.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Models\\Activity.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\Activity.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Models\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:03:11.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\Exercise.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Models\\Exercise.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\Exercise.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Models\\Exercise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:02:44.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WorkoutProgram.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\WorkoutProgram.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Models\\WorkoutProgram.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\WorkoutProgram.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Models\\WorkoutProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:02:17.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\User.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Models\\User.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T16:01:44.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:57:31.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Program.cs",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\Program.cs",
+              "RelativeToolTip": "norbit_praktika_final\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T15:53:15.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.json",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.json",
+              "RelativeToolTip": "norbit_praktika_final\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T15:48:07.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "norbit_praktika_final\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\\u0412\u0438\u043A\u0442\u043E\u0440\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\appsettings.Development.json",
+              "RelativeToolTip": "norbit_praktika_final\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T15:48:09.685Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

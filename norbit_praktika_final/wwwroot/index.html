@@ -1,0 +1,314 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Activity Check</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+            .header h1 {
+                color: #333;
+                margin-bottom: 10px;
+                font-size: 24px;
+            }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+            button:hover {
+                background: #0056b3;
+            }
+
+            button:disabled {
+                background: #ccc;
+                cursor: not-allowed;
+            }
+
+        .result {
+            text-align: center;
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .sticker {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-weight: bold;
+        }
+
+        .sticker-low {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            color: #856404;
+        }
+
+        .sticker-normal {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            color: #155724;
+        }
+
+        .sticker-high {
+            background: #f8d7da;
+            border: 2px solid #dc3545;
+            color: #721c24;
+        }
+
+        .sticker-empty {
+            background: #f8f9fa;
+            border: 2px solid #6c757d;
+            color: #495057;
+        }
+
+        .sticker-minutes {
+            font-size: 32px;
+            margin-bottom: 5px;
+        }
+
+        .sticker-label {
+            font-size: 14px;
+        }
+
+        .activity-info {
+            margin-top: 15px;
+        }
+
+        .activity-level {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .loading {
+            text-align: center;
+            color: #007bff;
+            padding: 20px;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 15px;
+            border: 1px solid #f5c6cb;
+        }
+
+        .no-data {
+            text-align: center;
+            color: #6c757d;
+            padding: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <div class="container">
+            <div class="header">
+                <h1>Проверка активности</h1>
+                <p>Узнайте уровень вашей активности за день</p>
+            </div>
+
+            <div class="form-group">
+                <label for="userId">ID пользователя:</label>
+                <input type="number"
+                       id="userId"
+                       v-model="userId"
+                       placeholder="Введите ID"
+                       min="1">
+            </div>
+
+            <div class="form-group">
+                <label for="selectedDate">Дата:</label>
+                <input type="date"
+                       id="selectedDate"
+                       v-model="selectedDate">
+            </div>
+
+            <button @click="checkActivity" :disabled="!userId || !selectedDate || loading">
+                {{ loading ? 'Загрузка...' : 'Проверить' }}
+            </button>
+
+            <div v-if="error" class="error">
+                {{ error }}
+            </div>
+
+            <div v-if="loading" class="loading">
+                Загрузка данных...
+            </div>
+
+            <div v-else-if="totalMinutes !== null" class="result">
+                <div class="sticker" :class="stickerClass">
+                    <div class="sticker-minutes">{{ totalMinutes }}</div>
+                    <div class="sticker-label">минут</div>
+                </div>
+
+                <div class="activity-info">
+                    <div class="activity-level">{{ activityLevel }}</div>
+                    <p>{{ activityDescription }}</p>
+                </div>
+            </div>
+
+            <div v-else-if="!loading && userId && selectedDate" class="no-data">
+                Нет активностей за выбранную дату
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const { createApp, ref, computed, onMounted } = Vue;
+
+        createApp({
+            setup() {
+                const userId = ref('');
+                const selectedDate = ref('');
+                const dailyActivities = ref([]);
+                const loading = ref(false);
+                const error = ref('');
+
+                const API_BASE = 'http://localhost:5039/api';
+
+                const checkActivity = async () => {
+                    if (!userId.value || !selectedDate.value) return;
+
+                    loading.value = true;
+                    error.value = '';
+                    dailyActivities.value = [];
+
+                    try {
+                        const dateObj = new Date(selectedDate.value);
+                        const formattedDate = dateObj.toISOString().split('T')[0];
+
+                        const response = await fetch(
+                            `${API_BASE}/activities?userId=${userId.value}&date=${formattedDate}`
+                        );
+
+                        if (!response.ok) {
+                            throw new Error('Ошибка загрузки данных');
+                        }
+
+                        const data = await response.json();
+                        dailyActivities.value = data;
+                    } catch (err) {
+                        error.value = 'Ошибка при загрузке данных: ' + err.message;
+                    } finally {
+                        loading.value = false;
+                    }
+                };
+
+                const totalMinutes = computed(() => {
+                    return dailyActivities.value.reduce((sum, activity) => sum + activity.minutes, 0);
+                });
+
+                const stickerClass = computed(() => {
+                    const minutes = totalMinutes.value;
+                    if (minutes === 0) return 'sticker-empty';
+                    if (minutes < 30) return 'sticker-low';
+                    if (minutes <= 90) return 'sticker-normal';
+                    return 'sticker-high';
+                });
+
+                const activityLevel = computed(() => {
+                    const minutes = totalMinutes.value;
+                    if (minutes === 0) return 'Нет активности';
+                    if (minutes < 30) return 'Низкая активность';
+                    if (minutes <= 90) return 'Нормальная активность';
+                    return 'Высокая активность';
+                });
+
+                const activityDescription = computed(() => {
+                    const minutes = totalMinutes.value;
+                    if (minutes === 0) return 'За этот день не было тренировок';
+                    if (minutes < 30) return 'Низкий уровень активности';
+                    if (minutes <= 90) return 'Хороший уровень активности';
+                    return 'Высокий уровень активности';
+                });
+
+                onMounted(() => {
+                    const today = new Date();
+                    selectedDate.value = today.toISOString().split('T')[0];
+                });
+
+                return {
+                    userId,
+                    selectedDate,
+                    dailyActivities,
+                    loading,
+                    error,
+                    totalMinutes,
+                    stickerClass,
+                    activityLevel,
+                    activityDescription,
+                    checkActivity
+                };
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>

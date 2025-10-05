@@ -1,0 +1,161 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>norbit_praktika_final</name>
+    </assembly>
+    <members>
+        <member name="M:WorkoutTracker.API.Controllers.ActivitiesController.GetActivities(System.Nullable{System.DateTime},System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32})">
+            <summary>
+            Получить список активностей
+            </summary>
+            <param name="date">Фильтр по конкретной дате (опционально)</param>
+            <param name="month">Фильтр по месяцу (1-12) (опционально)</param>
+            <param name="year">Фильтр по году (опционально)</param>
+            <param name="userId">Фильтр по ID пользователя (опционально)</param>
+            <returns>Список активностей с данными об упражнениях и пользователях</returns>
+            <response code="200">Возвращает список активностей</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ActivitiesController.CreateActivity(WorkoutTracker.API.DTOs.ActivityDto)">
+            <summary>
+            Создать новую активность
+            </summary>
+            <param name="dto">Данные активности</param>
+            <returns>Созданная активность</returns>
+            <response code="201">Активность успешно создана</response>
+            <response code="400">Некорректные данные, превышен лимит времени или упражнение неактивно</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ActivitiesController.UpdateActivity(System.Int32,WorkoutTracker.API.DTOs.ActivityDto)">
+            <summary>
+            Обновить активность
+            </summary>
+            <param name="id">ID активности</param>
+            <param name="dto">Обновленные данные активности</param>
+            <response code="204">Активность успешно обновлена</response>
+            <response code="400">Некорректные данные, превышен лимит времени или упражнение неактивно</response>
+            <response code="404">Активность не найдена</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ActivitiesController.DeleteActivity(System.Int32)">
+            <summary>
+            Удалить активность
+            </summary>
+            <param name="id">ID активности</param>
+            <response code="204">Активность успешно удалена</response>
+            <response code="404">Активность не найдена</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ExercisesController.GetExercises(System.Nullable{System.Int32})">
+            <summary>
+            Получить список упражнений
+            </summary>
+            <param name="userId">Фильтр по ID пользователя (опционально)</param>
+            <returns>Список упражнений</returns>
+            <response code="200">Возвращает список упражнений</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ExercisesController.CreateExercise(norbit_praktika_final.DTO.ExerciseDto)">
+            <summary>
+            Создать новое упражнение
+            </summary>
+            <param name="exerciseDto">Данные упражнения</param>
+            <returns>Созданное упражнение</returns>
+            <response code="201">Упражнение успешно создано</response>
+            <response code="400">Некорректные данные или связанные сущности не найдены</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ExercisesController.UpdateExercise(System.Int32,norbit_praktika_final.DTO.ExerciseDto)">
+            <summary>
+            Обновить упражнение
+            </summary>
+            <param name="id">ID упражнения</param>
+            <param name="exerciseDto">Обновленные данные упражнения</param>
+            <response code="204">Упражнение успешно обновлено</response>
+            <response code="400">Некорректные данные</response>
+            <response code="404">Упражнение не найдено</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.ExercisesController.DeleteExercise(System.Int32)">
+            <summary>
+            Удалить упражнение
+            </summary>
+            <param name="id">ID упражнения</param>
+            <response code="204">Упражнение успешно удалено</response>
+            <response code="404">Упражнение не найдено</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.UsersController.GetUsers">
+            <summary>
+            Получить список всех пользователей
+            </summary>
+            <returns>Список пользователей</returns>
+            <response code="200">Возвращает список пользователей</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.UsersController.GetUser(System.Int32)">
+            <summary>
+            Получить пользователя по ID
+            </summary>
+            <param name="id">ID пользователя</param>
+            <returns>Данные пользователя</returns>
+            <response code="200">Пользователь найден</response>
+            <response code="404">Пользователь не найден</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.UsersController.CreateUser(norbit_praktika_final.DTO.UserDto)">
+            <summary>
+            Создать нового пользователя
+            </summary>
+            <param name="userDto">Данные пользователя</param>
+            <returns>Созданный пользователь</returns>
+            <response code="201">Пользователь успешно создан</response>
+            <response code="400">Некорректные данные</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.UsersController.DeleteUser(System.Int32)">
+            <summary>
+            Удалить пользователя
+            </summary>
+            <param name="id">ID пользователя</param>
+            <response code="204">Пользователь успешно удален</response>
+            <response code="404">Пользователь не найден</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.WorkoutProgramsController.GetWorkoutPrograms(System.Nullable{System.Int32})">
+            <summary>
+            Получить список программ тренировок
+            </summary>
+            <param name="userId">Фильтр по ID пользователя (опционально)</param>
+            <returns>Список программ тренировок</returns>
+            <response code="200">Возвращает список программ</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.WorkoutProgramsController.CreateWorkoutProgram(norbit_praktika_final.DTO.WorkoutProgramDto)">
+            <summary>
+            Создать новую программу тренировок
+            </summary>
+            <param name="programDto">Данные программы тренировок</param>
+            <returns>Созданная программа</returns>
+            <response code="201">Программа успешно создана</response>
+            <response code="400">Некорректные данные или пользователь не найден</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.WorkoutProgramsController.UpdateWorkoutProgram(System.Int32,norbit_praktika_final.DTO.WorkoutProgramDto)">
+            <summary>
+            Обновить программу тренировок
+            </summary>
+            <param name="id">ID программы</param>
+            <param name="programDto">Обновленные данные программы</param>
+            <response code="204">Программа успешно обновлена</response>
+            <response code="400">Некорректные данные</response>
+            <response code="404">Программа не найдена</response>
+        </member>
+        <member name="M:WorkoutTracker.API.Controllers.WorkoutProgramsController.DeleteWorkoutProgram(System.Int32)">
+            <summary>
+            Удалить программу тренировок
+            </summary>
+            <param name="id">ID программы</param>
+            <response code="204">Программа успешно удалена</response>
+            <response code="404">Программа не найдена</response>
+        </member>
+        <member name="T:norbit_praktika_final.Migrations.InitialCreate">
+            <inheritdoc />
+        </member>
+        <member name="M:norbit_praktika_final.Migrations.InitialCreate.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:norbit_praktika_final.Migrations.InitialCreate.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:norbit_praktika_final.Migrations.InitialCreate.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

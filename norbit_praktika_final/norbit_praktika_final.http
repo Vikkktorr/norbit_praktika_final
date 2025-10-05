@@ -1,0 +1,6 @@
+@norbit_praktika_final_HostAddress = http://localhost:5039
+
+GET {{norbit_praktika_final_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

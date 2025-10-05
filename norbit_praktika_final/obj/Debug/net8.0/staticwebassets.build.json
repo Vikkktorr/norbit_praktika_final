@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "Sw64wE5fHgp8nKTwTuzbEBl2VJISy8PYjKhhsMQAdMU=",
+  "Source": "norbit_praktika_final",
+  "BasePath": "_content/norbit_praktika_final",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "norbit_praktika_final\\wwwroot",
+      "Source": "norbit_praktika_final",
+      "ContentRoot": "C:\\Users\\Виктор\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\",
+      "BasePath": "_content/norbit_praktika_final",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Виктор\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\index.html",
+      "SourceId": "norbit_praktika_final",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Виктор\\source\\repos\\norbit_praktika_final\\norbit_praktika_final\\wwwroot\\",
+      "BasePath": "_content/norbit_praktika_final",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}
